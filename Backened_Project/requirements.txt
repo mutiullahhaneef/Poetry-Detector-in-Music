@@ -1,0 +1,15 @@
+flask==3.1.2
+numpy
+transformers
+sentence-transformers
+torch
+torchvision
+torchaudio
+gunicorn
+pillow
+scikit-learn
+scipy
+safetensors
+huggingface_hub
+tokenizers
+fsspec
